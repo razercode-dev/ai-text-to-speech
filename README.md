@@ -1,12 +1,38 @@
-# React + Vite
+# AI text to Speech Converter
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+I'm make a AI App again, AI Text to Speech Converter.
+AI text to Speech a project based AI to convert Text to Speech (Sound).
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Technologies
 
-## Expanding the ESLint configuration
+- React + Vite
+- Tailwind CSS
+- Puter JS Integration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Features
+
+- Change Language Speech
+- Stop Speech
+- Input Text for convert (Max 3000 Characters)
+- Speech Button
+
+--
+
+## How to Run/Use
+
+Coming Soon!
+
+## Closing
+
+Thanks for visit.
+Don't forget star and follow this profile!
+
+## Author
+
+RazerCode- Sultan Ahmad
+
+## License
+
+The project used a MIT License.
